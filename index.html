@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maincraft-X - Minecraft Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <div>FPS: <span id="fpsCounter">0</span></div>
+            <div>Position: <span id="positionDisplay">0, 0, 0</span></div>
+            <div>Chunk: <span id="chunkDisplay">0, 0</span></div>
+        </div>
+        <div id="crosshair"></div>
+        <div id="inventory">
+            <div class="hotbar-slot selected" data-slot="0">🪵</div>
+            <div class="hotbar-slot" data-slot="1">🧱</div>
+            <div class="hotbar-slot" data-slot="2">🪨</div>
+            <div class="hotbar-slot" data-slot="3">🌱</div>
+            <div class="hotbar-slot" data-slot="4">🟫</div>
+            <div class="hotbar-slot" data-slot="5">⬜</div>
+            <div class="hotbar-slot" data-slot="6">🟨</div>
+            <div class="hotbar-slot" data-slot="7">🟫</div>
+            <div class="hotbar-slot" data-slot="8">🔴</div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
